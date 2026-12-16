@@ -13,12 +13,12 @@
 
 ### 1.1 How to use this manual
 
-Work through the 14 steps in section 3 in order. Each step says why it matters, what you need, what to do, what to keep on file, who owns it, when it is due and which paragraph applies. Tables 3 to 15 are working papers: copy them into Excel and complete them. Tick off section 4 as you go.
+Work through the 14 steps in section 3 in order. Tables 3 to 15 and the forms in Appendix A are working papers: copy them into Excel and complete them. Tick off section 4 as you go.
 
 Three rules apply throughout.
 
 1. **The approved classifications are fixed.** They come from the CFO paper. If your work suggests one is wrong, stop and tell the Financial Controller. Do not change it yourself.
-2. **This is a presentation change.** IFRS 18 covers presentation and disclosure [IFRS 18.2–3]; other standards still govern recognition and measurement [IFRS 18.4]. If profit before taxation or profit for the year moves, you have made an error.
+2. **This is a presentation change.** IFRS 18 covers presentation and disclosure [IFRS 18.2–3]; other standards still govern recognition and measurement [IFRS 18.4]. A reclassification must never change profit before taxation or profit for the year. Only a corrected error (Table 7) or a tax finding in Step 3 can. Moving a charge between income taxes and operating changes profit before taxation but not profit for the year.
 3. **Never fill a gap with an estimate.** Leave the field as **To be sourced**, and chase the owner named in Appendix B.
 
 ### 1.2 Do these five things this month
@@ -33,7 +33,7 @@ The comparative year began on 1 July 2026, so more than five months of it are al
 
 ### 1.3 Control totals
 
-Use the year ended 30 June 2026 as the practice run. It will not be a comparative in the first IFRS 18 statements, but its answers are known. If your template does not reproduce Table 1, do not use it for 2027.
+The year ended 30 June 2026 is the practice run, because its answers are known. It will not be a comparative. If your template does not reproduce Table 1, do not use it for 2027.
 
 **Table 1: Control totals, year ended 30 June 2026**
 
@@ -44,7 +44,7 @@ Use the year ended 30 June 2026 as the practice run. It will not be a comparativ
 | Profit before financing and income taxes | n/a | 1,920 | 1,665 + 140 + 40 + 75 |
 | Profit before taxation | 1,510 | 1,510 | 1,920 − 350 − 60 |
 | Profit for the year | 1,060 | 1,060 | 1,510 − 450 |
-| EBITDA: Historical EBITDA / IFRS 18 subtotal | 2,145 | 1,965 | 1,845 + 300 / 1,665 + 300 |
+| EBITDA: Historical EBITDA / IFRS 18 subtotal | 2,145 | 1,965 | 1,845 + 300 / 1,665 + 300. Final only when nil IAS 36 impairment is confirmed in writing |
 | Change in net operating cash flow | – | +220 | 395 − 135 − 40 |
 
 *Interest cover of 5.23 times (Historical EBITDA) and 4.79 times (IFRS 18 subtotal) is **(illustrative)** in the CFO paper until the loan agreement is read. The finance team must not quote either figure, or the related headroom of 505 and 325, outside the company.*
@@ -82,15 +82,24 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 | Oct 2027 | Prepare quarterly report / review / Audit Committee and Board approval | 11, 14 | Financial Reporting Manager / CFO with auditors / CFO and Company Secretary | WP-11 | 15 / 20 / 25 October 2027 | SECP limit 30 October 2027 |
 | Oct 2027 | Give PSX notice of the Board meeting and declare the closed period | 14 | Company Secretary | PUCARS notice | 18 October 2027 at the latest | Board approval on 25 October 2027 |
 | Oct–Nov 2027 | Corporate briefing session on the year to 30 June 2027, within 30 days of the annual general meeting | 7 | Head of Investor Relations | Cleared presentation | Set by the meeting date | Last use of Historical EBITDA |
-| Jan–Feb 2028 | Half-year report to 31 December 2027 | 12 | Financial Reporting Manager | WP-12 | 15 February 2028* | SECP limit 29 February 2028 |
-| Apr 2028 | Nine-month report to 31 March 2028 | 12 | Financial Reporting Manager | WP-12 | 20 April 2028* | SECP limit 30 April 2028 |
+| Jan 2028 | Prepare half-year report to 31 December 2027 | 12 | Financial Reporting Manager | WP-12 | 31 January 2028* | SECP limit 29 February 2028 |
+| Feb 2028 | Auditors' limited scope review of the half-year | 12 | CFO with auditors | Review report | 14 February 2028* | Half-year report |
+| Feb 2028 | Notice to PSX; closed period | 14 | Company Secretary | PUCARS notice | 14 February 2028* | Half-year report |
+| Feb 2028 | Audit Committee and Board approval; announce and transmit | 14 | CFO and Company Secretary | Minutes; transmission receipt | Approve 22 February, transmit by 24 February 2028* | SECP limit 29 February 2028 |
+| Apr 2028 | Prepare nine-month report to 31 March 2028 | 12 | Financial Reporting Manager | WP-12 | 14 April 2028* | SECP limit 30 April 2028 |
+| Apr 2028 | Notice to PSX; closed period | 14 | Company Secretary | PUCARS notice | 17 April 2028* | Nine-month report |
+| Apr 2028 | Audit Committee and Board approval; announce and transmit | 14 | CFO and Company Secretary | Minutes; transmission receipt | Approve 25 April, transmit by 28 April 2028* | SECP limit 30 April 2028 |
 | May 2028 | Build draft annual statements on nine-month figures | 13 | Financial Controller | WP-13 shell | 31 May 2028* | First annual statements |
 | 30 June 2028 | **First IFRS 18 annual period ends** | | | | | |
-| Jul–Sep 2028 | Complete, review and approve annual statements | 13, 14 | Financial Controller; CFO | WP-13, WP-14 | 15 September 2028* | First annual statements |
+| Jul 2028 | Complete draft annual statements | 13 | Financial Controller | WP-13 | 31 July 2028* | First annual statements |
+| Aug 2028 | Complete the external audit | 13 | CFO with auditors | Cleared audit points | 31 August 2028* | First annual statements |
+| Sep 2028 | Notice to PSX; Audit Committee review | 14 | Company Secretary; CFO | PUCARS notice; minutes | 7 and 8 September 2028* | First annual statements |
+| Sep 2028 | Board approval and results announcement | 14 | CFO and Company Secretary | WP-14 | 15 September 2028* | First annual statements |
+| Sep–Oct 2028 | Send annual report to PSX and shareholders | 14 | Company Secretary | Transmission receipt | At least 21 days before the annual general meeting | Meeting due by 28 October 2028 |
 
-*\* New proposed dates. All others follow the CFO paper's action plan or fall within it. SECP limits are calculated as 30 or 60 days from the quarter end. 30 October 2027 is a Saturday and 30 April 2028 a Sunday, so plan to transmit on the working day before. Annual statements must be laid before the annual general meeting within 120 days of the year end,[^2] which is 28 October 2028.*
+*\* New proposed dates. All others follow the CFO paper's action plan or fall within it. SECP limits are calculated as 30 or 60 days from the quarter end. 30 October 2027 is a Saturday and 30 April 2028 a Sunday, so transmit on the working day before. Eid al-Fitr is expected around 26–27 February 2028, just before the half-year limit. Annual statements must be laid before the annual general meeting within 120 days of the year end,[^2] which is 28 October 2028.*
 
-**What can wait.** Drafting annual notes, policies and the C3 reconciliation can wait until 2028. Evidence collection cannot: once staff move on and records are archived, splitting an old balance becomes guesswork.
+**What can wait.** Drafting annual notes, policies and the C3 reconciliation can wait until 2028. Evidence collection cannot.
 
 ---
 
@@ -100,7 +109,7 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 
 #### Step 1. Freeze the existing presentation
 
-**Purpose.** Every reconciliation starts from amounts already published under IAS 1 [IFRS 18.C3(b), C5(b)]. Those amounts need to be fixed before anyone starts moving them.
+**Purpose.** Every reconciliation starts from amounts already published under IAS 1 [IFRS 18.C3(b), C5(b)]. Fix them first.
 
 **Inputs.** Published statements for the year ended 30 June 2026 and the quarter ended 30 September 2026; closing trial balances; the current line-item grouping.
 
@@ -119,7 +128,7 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 
 #### Step 2. Identify the ledger accounts and what is inside them
 
-**Purpose.** A classification is only as good as the account beneath it. Some accounts hold one kind of item and can be mapped whole. Others cannot.
+**Purpose.** Some accounts hold one kind of item and can be mapped whole. Others cannot.
 
 **Inputs.** Chart of accounts (**To be sourced**: Saher's codes are not in the brief); ledger export from 1 July 2026 showing date, account, counterparty, description and amount.
 
@@ -149,9 +158,10 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 | Disposal gains and losses | What was sold? | Vehicles and other operating assets: operating. Shares or T-bills: investing | [IFRS 18.54(b), B47(g), B49(e)] |
 | Exchange differences | Which balance was retranslated? | Follow that balance: trade payable, operating; loan, financing; foreign currency cash, investing | [IFRS 18.53(b), B65–B68] |
 | Interest expense | Which liability? | Loans, leases and interest recognised on supplier credit: all financing, but keep separate tags | [IFRS 18.60–61, B54(a), B54(c)] |
-| WPPF and WWF | Which fund, and on what base is it calculated? | Separate tags. Operating, provisional **(judgement)** | [IFRS 18.52, 67; IAS 12.2] |
+| WPPF | Is it a share of profit paid to employees? | Operating, provisional **(judgement)**, and an employee benefit if confirmed.[^8] Own tag | [IFRS 18.52; IAS 19.19, 23] |
+| WWF | Is it based on taxable profit? | If not, a levy: operating. If so, income taxes. Operating, provisional **(judgement)**. Own tag | [IFRS 18.52, 67; IAS 12.2] |
 | Rent | Short-term or low-value lease, or a recognised lease liability? | Rent expense: operating. Interest on a lease liability: financing | [IFRS 18.52, 61, B54(c); IFRS 16.6] |
-| Income tax | IAS 12 tax, or a levy? | IAS 12 tax: income taxes. Anything else: operating | [IFRS 18.52, 67] |
+| Income tax | IAS 12 tax, final tax or minimum tax? | Complete Form A5. IAS 12 part: income taxes. Levy part: operating | [IFRS 18.52, 67] |
 
 **Output/evidence.** WP-02, with the transaction listing for every **Split** account.
 
@@ -167,11 +177,11 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 
 **Actions.**
 
-1. Document why Saher has no specified main business activity: it sells packaged food and personal care products, and neither invests in assets nor finances customers as a main business **(judgement)**. Attach evidence such as segment or management reports, the business description and the size and purpose of the deposits and shares. This is a matter of fact, not assertion [IFRS 18.B33].
+1. Document why Saher has no specified main business activity: it sells packaged food and personal care products, and neither invests in assets nor finances customers as a main business **(judgement)**. Attach evidence, such as management reports and the size and purpose of the deposits and shares [IFRS 18.B33].
 2. Check each Table 5 line against WP-02. Replace **To be sourced** amounts as data arrives.
 3. Close the fact checks in the last column. They may confirm a judgement or reopen it.
-4. For WPPF and WWF, have the Head of Tax record, *fund by fund*, the governing law, the base used, and whether that base is taxable profit [IAS 12.2]. If either is an income tax, stop: that amount would move to income taxes and operating profit would rise. The Financial Controller must take it to the CFO.
-5. Have the Head of Tax confirm whether the 450 includes final tax or a minimum-tax levy. ICAP's guidance treats final taxes as levies.[^3] A levy would be operating [IFRS 18.52, 67], so the amount would move and operating profit would fall.
+4. Have the Head of Tax complete Form A6 for WPPF and WWF separately. They raise different questions: WPPF is a share of profit for employees, which IAS 19 covers even when a statute sets the formula;[^8] WWF depends on whether its base is taxable profit [IAS 12.2].
+5. Have the Head of Tax complete Form A5 for the 450. ICAP's guidance treats final tax as a levy and splits minimum tax between income tax and levy.[^3] If either form moves an amount, stop and take it to the CFO.
 6. Obtain CFO approval, then the auditors' written view.
 
 **Table 5: Line-item mapping, year ended 30 June 2026 (WP-03)**
@@ -199,16 +209,16 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 | M5c | Gain on disposal of delivery vehicles | 30 | Operating | [IFRS 18.B48(a), B49(e)] | Gain follows the asset | None |
 | M5d | Scrap sales | 100 | Operating **(judgement)** | [IFRS 18.52] | Trading activity; fits no other category | Presented as its own line |
 | **M6** | **Other expenses** | (95) | Operating | [IFRS 18.41, 43] | Line is broken up and renamed | None |
-| M6a | WPPF | To be sourced (with M6b: 70) | Operating, **provisional (judgement)** | [IFRS 18.52, 67; IAS 12.2; IAS 19.19, 23] | Profit-sharing with employees is an expense | Split, law, base, auditors' view |
-| M6b | WWF | To be sourced (with M6a: 70) | Operating, **provisional (judgement)** | [IFRS 18.52, 67; IAS 12.2] | Operating unless it is an income tax | As M6a; the less certain of the two |
+| M6a | WPPF | To be sourced (with M6b: 70) | Operating, **provisional (judgement)** | [IFRS 18.52, 67; IAS 12.2; IAS 19.19, 23] | Profit-sharing with employees is an expense, and an employee benefit[^8] | Form A6: split, law, any part not payable to employees, auditors' view |
+| M6b | WWF | To be sourced (with M6a: 70) | Operating, **provisional (judgement)** | [IFRS 18.52, 67; IAS 12.2] | A levy unless based on taxable profit | Form A6: split, law, base, auditors' view. The less certain of the two |
 | M6c | Exchange loss on amounts owed to foreign supplier | (25) | Operating **(judgement)** | [IFRS 18.B65, B67] | Follows the purchase behind the payable | Confirm no interest was recognised on the payable |
 | **M7** | **Finance costs** | (410) | Financing | [IFRS 18.59–61] | See below | None |
 | M7a | Interest on running finance and term loan | (350) | Financing | [IFRS 18.59(a), 60, B51(a)] | Borrowing that only raises finance | Split between the two facilities |
 | M7b | Interest on lease liabilities | (60) | Financing | [IFRS 18.61, B54(c)] | Interest on another type of liability | None |
 | **M8** | **Share of profit of associate** | 75 | Investing | [IFRS 18.53(a), 55(a), 75(a)(iii)] | Equity-accounted associates are always investing | None |
-| **M9** | **Taxation** | (450) | Income taxes **(judgement)** | [IFRS 18.67] | All treated as IAS 12 tax | Confirm no final tax or levy is included |
+| **M9** | **Taxation** | (450) | Income taxes **(judgement)** | [IFRS 18.67] | All treated as IAS 12 tax | Form A5: final tax and minimum tax |
 
-**Table 6: Proof that the mapping is complete**
+**Table 6: Proof that the mapping adds up**
 
 | Category | Working | Total |
 |---|---|---:|
@@ -219,7 +229,7 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 | Income taxes | | (450) |
 | **Profit for the year** | 1,510 − 450 | **1,060** |
 
-**Output/evidence.** WP-03: signed mapping, main business activity memo, WPPF/WWF memo, tax charge confirmation and auditors' letter.
+**Output/evidence.** WP-03: signed mapping, main business activity memo, Forms A5 and A6, and auditors' letter.
 
 **Owner.** Financial Controller; CFO approves. **Deadline.** 31 January 2027; auditors' view by 30 April 2027.
 
@@ -250,7 +260,7 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 
 #### Step 5. Prepare reporting reclassifications
 
-**Purpose.** Most changes move an amount between lines of a report. They are not accounting entries, and posting them as journals would damage records that support published statements.
+**Purpose.** Most changes move an amount between lines of a report. Posting them as journals would damage the records behind published statements.
 
 **Inputs.** WP-04; Table 7.
 
@@ -258,7 +268,7 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 
 1. Use Table 7 to decide whether anything belongs in the ledger. Usually nothing does.
 2. Record each reporting adjustment in the format of Table 8, in the reporting file or consolidation pack only.
-3. Check that every adjustment sums to nil and that profit before taxation is unchanged.
+3. Check that every adjustment sums to nil and leaves profit before taxation unchanged.
 4. If you find a genuine mistake, such as a cost in the wrong period, do not bury it here. Send it to the Financial Controller as a possible error.
 
 **Table 7: Ledger entry or reporting adjustment?**
@@ -270,6 +280,7 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 | Balance needs splitting, closed month | Split in WP-04 | No |
 | Balance needs splitting, from 1 July 2027 | Post to new code | No reclassification journal; posting rule changes |
 | Amount, account or period was wrong under IAS 1 | Normal error process | Only if that process requires it |
+| Charge moves between income taxes and operating (Forms A5, A6) | Not an IFRS 18 adjustment. Show it separately from R1–R4. First ask whether the published IAS 1 figure was itself wrong | Only if the error process requires it |
 
 **Table 8: Worked example, reporting adjustments for the year ended 30 June 2026 (WP-05)**
 
@@ -297,25 +308,25 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 **Actions.**
 
 1. **Fix the totals first.** Agree each one to its register and the ledger. For 2026: depreciation 280, amortisation 20, employee benefits 1,150, write-downs 45.
-2. **Check the definitions.** Depreciation includes right-of-use assets [IFRS 18.83(a)(i)], so confirm whether 280 does. Impairment means IAS 36 losses only [IFRS 18.83(a)(iv)]. If WPPF is an employee benefit, check whether it is already in the 1,150.
+2. **Check the definitions.** Depreciation includes right-of-use assets [IFRS 18.83(a)(i)], so confirm whether 280 does. Impairment means IAS 36 losses only [IFRS 18.83(a)(iv)]; get the register or a written nil, because silence in the brief is not evidence. If WPPF is an employee benefit, check whether it is already in the 1,150.
 3. **Allocate directly where possible:** vehicles by asset tag, staff by cost centre, software by user department.
 4. **Allocate shared items on a stated basis**, such as headcount for staff or floor area for buildings **(judgement)**. Use the same basis the ledger uses for the function lines. Record it and keep it consistent.
 5. **Complete Table 9.** Each row must add across to its total. If a cell exceeds its function line, either the allocation is wrong or the total includes capitalised cost (action 7).
-6. **List any line outside operating** that contains part of a total [IFRS 18.83(b)(ii)].
+6. **List any line outside operating** that contains part of a total, on Form A7 [IFRS 18.83(b)(ii)].
 7. **Explain capitalised amounts.** If a total includes cost taken to inventory or another asset, say so and name the asset [IFRS 18.B84(b)].
 8. **Describe each function line** in words: what kinds of expense it contains [IFRS 18.82(b)].
 
 **Table 9: Specified-expenses note and working schedule (WP-06)**
 
-| Expense | Cost of sales | Distribution costs | Administrative expenses | Other operating lines | Total, 2026 | Source to agree to | Allocation needed | Responsible |
-|---|---:|---:|---:|---:|---:|---|---|---|
-| Depreciation | To be sourced | To be sourced (includes vehicles) | To be sourced | To be sourced | 280 | Fixed asset and right-of-use registers | Asset location or user | Financial Controller |
-| Amortisation | To be sourced | To be sourced | To be sourced (includes software) | To be sourced | 20 | Intangible asset register | User department | Financial Controller |
-| Employee benefits | To be sourced | To be sourced (includes sales staff) | To be sourced (includes head office staff) | To be sourced | 1,150 | Payroll and IAS 19 workings | Cost centre | HR |
-| Impairment losses (IAS 36) | – | – | – | – | None mentioned in the brief | Impairment review | Asset | Financial Controller |
-| Inventory write-downs, net of reversals | 45 | – | – | – | 45 | Inventory provision movement | None | Cost Accounting |
+| Expense | Cost of sales | Distribution costs | Administrative expenses | Other operating lines | Lines outside operating (name them) | Total, 2026 | Source to agree to | Allocation needed | Responsible |
+|---|---:|---:|---:|---:|---|---:|---|---|---|
+| Depreciation | To be sourced | To be sourced (includes vehicles) | To be sourced | To be sourced | To be sourced, or none | 280 | Fixed asset and right-of-use registers | Asset location or user | Financial Controller |
+| Amortisation | To be sourced | To be sourced | To be sourced (includes software) | To be sourced | To be sourced, or none | 20 | Intangible asset register | User department | Financial Controller |
+| Employee benefits | To be sourced | To be sourced (includes sales staff) | To be sourced (includes head office staff) | To be sourced (WPPF, if an employee benefit) | To be sourced, or none | 1,150 | Payroll and IAS 19 workings | Cost centre | HR |
+| Impairment losses (IAS 36) | To be sourced | To be sourced | To be sourced | To be sourced | To be sourced | To be sourced (the brief mentions none) | Impairment review, or written nil confirmation | Asset | Financial Controller |
+| Inventory write-downs, net of reversals | 45 | – | – | – | – | 45 | Inventory provision movement | None | Cost Accounting |
 
-*Prepare one table for each period presented: the year ending 30 June 2027 and the year ending 30 June 2028. Show reversals separately in the working paper. Add a line naming any item outside operating, or state "none".*
+*Prepare one table for each period presented: the year ending 30 June 2027 and the year ending 30 June 2028. Show reversals separately. Support any amount outside operating on Form A7.*
 
 **Output/evidence.** WP-06: the table, register agreements, allocation basis, and the draft wording for actions 6 to 8.
 
@@ -325,34 +336,37 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 
 #### Step 7. Identify MPMs and prepare the note
 
-**Purpose.** Some figures used in investor briefings become a note to the financial statements. Others do not. The test is the definition, not how important management thinks the figure is.
+**Purpose.** Some figures used in investor briefings become a note to the financial statements. The definition decides which.
 
 **Inputs.** Results announcements, investor presentations and management commentary since 1 July 2026; calculation files; the tax computation.
 
 **Actions.**
 
-1. List every performance measure Saher publishes. Include the top half of any published ratio, because it can be an MPM itself [IFRS 18.B117].
-2. Put each through four questions:
+1. List every performance measure Saher publishes. For a published ratio, list both the numerator and the denominator, because either can be an MPM [IFRS 18.B117].
+2. Put each through five questions:
    - Is it a subtotal of income and expenses? Cash flow measures, ratios and income-only figures are not [IFRS 18.117, B116].
-   - Is it used in public communications? Written presentations count. Speech, transcripts and social media posts do not [IFRS 18.B119]. Nor do confidential presentations to a small number of identifiable investors.[^5]
+   - Is it used in public communications? Written presentations count. Speech, transcripts and social media posts do not [IFRS 18.B119]. Table 10 covers confidential presentations.
    - Is it absent from the list in [IFRS 18.118], and not required by another standard?
    - Does it give management's view of the whole company's performance? Presume yes [IFRS 18.119], unless there is reasonable and supportable evidence against [IFRS 18.120].
-3. Four yes answers make it an MPM. Record the result in Table 10.
+   - Does it relate to the same period as the statements? An annual-only measure is not an MPM in a quarterly report, or the reverse [IFRS 18.B120]. If briefings follow the accounts, look at the previous period's briefing too [IFRS 18.B121].
+3. Five yes answers make it an MPM for that period. Record the result in Table 10.
 4. Complete Table 11 for each MPM. The Head of Tax supplies the tax effect and its method [IFRS 18.123(d)–(e), B141].
 5. Put all MPMs in one note, with the statement that they give management's view and may not be comparable with other companies' measures [IFRS 18.122].
 6. Record the CFO's decision to retire Historical EBITDA after the June 2027 results briefing. That record is the evidence needed under [IFRS 18.B122].
-7. Have Investor Relations clear every later publication against Table 10 before release. Include the presentation for the yearly corporate briefing session. PSX requires it to be published at least a day before the session,[^7] so treat its figures as public communications **(judgement)**. The 2027 session will probably fall inside the first IFRS 18 year. Label each figure with its period, and state that Historical EBITDA is being shown for the last time.
+7. Have Investor Relations clear every later publication against Table 10, including the yearly corporate briefing session.
 
 **Table 10: Measure register (WP-07)**
 
-| Measure | 2026 | Subtotal? | Public? | Not listed in 118? | Result | Action |
-|---|---:|---|---|---|---|---|
-| Historical EBITDA | 2,145 | Yes | Yes | Yes | MPM if used for any IFRS 18 period **(judgement)** | Retire after the June 2027 results briefing. If kept, complete Table 12 |
-| IFRS 18 subtotal (operating profit before depreciation, amortisation and IAS 36 impairments) | 1,965 | Yes | From September 2027 | No: listed [IFRS 18.118(b)] | Not an MPM **(judgement)** | Do not adjust it, and use the full description as its label |
-| Adjusted profit after tax | To be sourced (1,030 before tax effect) | Yes | Yes | Yes | MPM **(judgement)** | Complete Table 11 |
-| Gross profit | 3,600 | Yes | – | No: listed [IFRS 18.118(a)] | Not an MPM | None |
-| Covenant EBITDA in a confidential lender certificate | To be sourced | Yes | No | – | Not an MPM **(judgement)** | Keep it confidential |
-| *Other measures found* | To be sourced | | | | | |
+| Measure or communication | 2026 | Subtotal? | Public? | Not listed in 118? | Period: quarter, year or both | Result | Action |
+|---|---:|---|---|---|---|---|---|
+| Historical EBITDA | 2,145 | Yes | Yes | Yes | To be sourced | MPM in any IFRS 18 period it is used for **(judgement)** | Retire after the June 2027 results briefing. If kept, complete Table 12 |
+| IFRS 18 subtotal (operating profit before depreciation, amortisation and IAS 36 impairments) | 1,965, subject to nil impairment | Yes | From September 2027 | No: listed [IFRS 18.118(b)] | Both | Not an MPM **(judgement)** | Do not adjust it. Use the full description as its label |
+| Adjusted profit after tax | To be sourced (1,030 before tax effect) | Yes | Yes | Yes | To be sourced | MPM in each period it is used for **(judgement)** | Complete Table 11 |
+| Gross profit | 3,600 | Yes | – | No: listed [IFRS 18.118(a)] | Both | Not an MPM | None |
+| Covenant EBITDA in a confidential lender certificate | To be sourced | Yes | No | – | As the agreement requires | Not an MPM **(judgement)** | Keep it confidential |
+| Confidential investor presentation | – | – | Not public only if **all** are true: few, identifiable recipients; an agreement that requires confidentiality and prevents redistribution; not online, in a press release, sent to analysts or open to a wider audience[^5] | – | – | Judge each presentation separately | Investor Relations files the recipient list and agreement. Any doubt: treat as public |
+| Corporate briefing session slides | – | – | Yes **(judgement)**: PSX requires publication at least one day before[^7] | – | The year presented | Screen every measure | The slides compare four years. Label each figure IAS 1 or IFRS 18, and say Historical EBITDA is shown for the last time |
+| *Other measures, including ratio numerators and denominators* | To be sourced | | | | | | |
 
 **Table 11: MPM reconciliation template, adjusted profit after tax**
 
@@ -390,7 +404,7 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 
 #### Step 8. Prepare the restated statement of profit or loss
 
-**Purpose.** This turns the mapping into the statement readers will see, plus the line-by-line reconciliation that must accompany it.
+**Purpose.** This produces the new statement and its line-by-line reconciliation.
 
 **Inputs.** WP-01, WP-03, WP-05; Table 13 as the model.
 
@@ -401,8 +415,9 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 3. Add across and down. Do not type over a formula.
 4. Present operating profit, profit before financing and income taxes, and profit for the year. All three are required [IFRS 18.69].
 5. Check the four proofs under Table 13.
-6. Check the labels. "Other income" and "Other expenses" have gone; use "other" only when nothing more informative fits [IFRS 18.B25–B26]. WPPF and WWF and the exchange loss sit beside function lines. IFRS 18 allows this mix, provided labels show clearly what each line contains [IFRS 18.B82].[^6] If WPPF is an employee benefit, its label and the specified-expenses note must agree.
-7. Save the three columns. They are the reconciliation needed for each comparative period [IFRS 18.C3, C5].
+6. Check the labels. "Other income" and "Other expenses" have gone; use "other" only when nothing more informative fits [IFRS 18.B25–B26].
+7. Document why mixing nature and function lines gives the *most useful structured summary* [IFRS 18.78, B80, B85].[^6] Proposed reason: WPPF and WWF are charged on profit, and the exchange loss arises on a payable, so none belongs to one function **(judgement)**. Labels must show what each line contains [IFRS 18.B82]; if WPPF is an employee benefit, its label and Table 9 must agree.
+8. Save the three columns. They are the reconciliation needed for each comparative period [IFRS 18.C3, C5].
 
 **Table 13: Restated statement of profit or loss, year ended 30 June 2026 (WP-08 model)**
 
@@ -437,11 +452,11 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 
 **Owner.** Financial Reporting Manager; Financial Controller reviews. **Deadline.** 31 May 2027 for the September 2026 quarter; 30 September 2027 for the other periods in Table 16.
 
-**Applicable requirement.** [IFRS 18.69–72, 75, 82(a), C3, C5].
+**Applicable requirement.** [IFRS 18.69–72, 75, 78, 82(a), B82, C3, C5].
 
 #### Step 9. Restate the statement of cash flows
 
-**Purpose.** IAS 7 changes with IFRS 18 [IAS 7.64]. Two things move: the starting point, and the place of interest and dividends.
+**Purpose.** IAS 7 changes with IFRS 18 [IAS 7.64]. The starting point moves, and so do interest and dividends.
 
 **Inputs.** The existing cash flow working; interest, dividend and lease payment records; WP-08.
 
@@ -481,7 +496,7 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 
 *Starting-point check: 1,510 + 410 − 140 − 40 − 75 = 1,665. The 155 difference has no cash effect. Include the inventory write-down of 45 once only: as a non-cash item or within the inventory movement, not both.*
 
-**What stays the same.** Working capital movements, income tax in operating unless specifically identified with investing or financing [IAS 7.35], purchases and sales of vehicles in investing, lease principal in financing [IAS 7.17(e)], dividends paid in financing, and the cash balance itself. Do not describe the extra 220 as better cash generation in any commentary.
+**What stays the same.** Working capital movements, income tax in operating unless specifically identified with investing or financing [IAS 7.35], purchases and sales of vehicles in investing, lease principal in financing [IAS 7.17(e)], dividends paid in financing, and the cash balance itself. Do not call the extra 220 better cash generation.
 
 **Output/evidence.** WP-09: Tables 14 and 15, the explanation of the 15 and 5, and the cash balance agreement.
 
@@ -491,14 +506,14 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 
 #### Step 10. Run the dry run and complete the comparative set
 
-**Purpose.** The September 2026 quarter is the first comparative to be published. A trial in May leaves time to fix problems before October.
+**Purpose.** The September 2026 quarter is the first comparative to be published. A May trial leaves time to fix problems.
 
 **Inputs.** WP-01 to WP-09 for each period.
 
 **Actions.**
 
 1. Produce the September 2026 quarter in full: statement, reconciliation, cash flows and MPM note.
-2. Give the file to an accountant who did not prepare it. Ask them to rebuild operating profit from the ledger export using only the working papers. If they cannot, improve the papers.
+2. Give the file to an accountant who did not prepare it. Ask them to rebuild operating profit from the ledger export using only the working papers.
 3. Log every exception with an owner and a closing date.
 4. Repeat for each period in Table 16. Show the latest quarter as well as the year to date where they differ.
 5. When the June 2027 audit closes, roll audit adjustments through WP-04, WP-05 and WP-08.
@@ -524,7 +539,7 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 
 #### Step 11. Prepare the first quarterly report, 30 September 2027
 
-**Purpose.** This is the first time the market sees the new format. Special rules apply in the first year, and they differ from the annual ones.
+**Purpose.** This is the first time the market sees the new format. The first-year rules differ from the annual ones.
 
 **Inputs.** Ledger from the new codes; WP-10 for September 2026; updated WP-07.
 
@@ -586,17 +601,17 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 2. Derive each quarter by subtracting the earlier year-to-date total, then check it to the ledger for those three months.
 3. Keep classifications identical to the September report [IFRS 18.30]. If an answer on WPPF, WWF or tax has changed, tell the CFO before drafting.
 4. Update the measure register for anything published since the last report.
-5. Give the auditors WP-10 and WP-12 for the half-year at least two weeks before approval **(judgement)**.
+5. Give the auditors WP-10 and WP-12 for the half-year by 31 January 2028.
 
 **Output/evidence.** WP-12 for each report, with the auditors' review report for the half-year.
 
-**Owner.** Financial Reporting Manager; Financial Controller reviews. **Deadline.** 15 February 2028 and 20 April 2028.
+**Owner.** Financial Reporting Manager; Financial Controller reviews. **Deadline.** 31 January 2028 and 14 April 2028, then the review and approval dates in Table 2.
 
 **Applicable requirement.** [IFRS 18.C4–C5; IAS 34.16A, 20].
 
 #### Step 13. Prepare the first annual statements, 30 June 2028
 
-**Purpose.** The annual statements bring everything together and add the disclosures that the quarterly reports left out.
+**Purpose.** The annual statements add the disclosures that the quarterly reports left out.
 
 **Inputs.** WP-03 to WP-12; audited 2027 figures; 2028 ledger.
 
@@ -613,7 +628,7 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 
 **Output/evidence.** WP-13: annual statements cross-referenced to working papers, with a completed disclosure checklist.
 
-**Owner.** Financial Controller. **Deadline.** Shell by 31 May 2028; final by 15 September 2028.
+**Owner.** Financial Controller. **Deadline.** Shell by 31 May, draft by 31 July, audit complete by 31 August and approval by 15 September 2028.
 
 **Applicable requirement.** [IFRS 18.31–33, 69, 82–83, 103, 122–123, C2–C3, C6].
 
@@ -630,7 +645,7 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 3. **Financial Controller:** compare classifications with WP-03 and the CFO paper; review open items; confirm no **To be sourced** field remains in anything to be published.
 4. **CFO:** approve judgements, the MPM note and the commentary.
 5. **Audit Committee and Board:** approve before publication. The chief executive, a director and the CFO sign quarterly statements.[^2]
-6. **Company Secretary:** give PSX at least one week's notice of the Board meeting. Declare the closed period, which starts when the draft results go to the Board and ends once they are public.[^7] Send the results to PSX before anyone else.
+6. **Company Secretary:** give PSX at least one week's notice of the Board meeting. Declare the closed period, which starts when the draft results go to the Board and ends once they are public.[^7] Send the results to PSX before anyone else (Regulation 5.6.1(a)).[^7]
 7. Where the preparer is also the manager, appoint another reviewer. Nobody signs off their own work.
 
 **Table 19: Evidence file**
@@ -655,7 +670,7 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 
 **Owner.** CFO. **Deadline.** Before each publication date in Table 2.
 
-**Applicable requirement.** Section 237 of the Companies Act, 2017, as described by the SECP, for quarterly approval and signature.[^2] PSX Regulations 5.6.4, 5.6.8, 5.6.9 and 5.9.2 for notices, closed periods and results.[^7] The review levels are an internal control **(judgement)**.
+**Applicable requirement.** Section 237 of the Companies Act, 2017, as described by the SECP, for quarterly approval and signature.[^2] PSX Regulations 5.6.1(a), 5.6.4, 5.6.8, 5.6.9 and 5.9.2 for notices, closed periods and results.[^7] The review levels are an internal control **(judgement)**.
 
 ---
 
@@ -670,8 +685,8 @@ Status: **N** not started, **P** in progress, **C** complete. The reviewer signs
 | ☐ | 2 | Every income and expense account listed in Table 3 and marked Whole or Split | 2 | Financial Reporting Manager | 15 Jan 2027 | | |
 | ☐ | 3 | Practice run reproduces every Table 1 control total | 8, 9 | Reporting accountant | 31 Jan 2027 | | |
 | ☐ | 4 | Main business activity memo signed, evidence attached | 3 | Financial Controller | 31 Jan 2027 | | |
-| ☐ | 5 | WPPF and WWF: split, law, base and IAS 12 answer recorded for each fund | 3 | Head of Tax | 31 Jan 2027 | | |
-| ☐ | 6 | Tax charge checked for final tax and levies | 3 | Head of Tax | 31 Jan 2027 | | |
+| ☐ | 5 | Form A6 complete: WPPF and WWF concluded separately | 3 | Head of Tax | 31 Jan 2027 | | |
+| ☐ | 6 | Form A5 complete and agrees to the 450 | 3 | Head of Tax | 31 Jan 2027 | | |
 | ☐ | 7 | Foreign supplier credit terms checked for recognised interest | 3 | Procurement and Head of Treasury | 31 Jan 2027 | | |
 | ☐ | 8 | Table 5 approved by CFO | 3 | Financial Controller | 31 Jan 2027 | | |
 | ☐ | 9 | Auditors' written view received | 3, 7 | Financial Controller | 30 Apr 2027 | | |
@@ -680,8 +695,8 @@ Status: **N** not started, **P** in progress, **C** complete. The reviewer signs
 | ☐ | 11 | Monthly tagging up to date | 4 | Reporting accountant | Monthly to 30 Jun 2027 | | |
 | ☐ | 12 | New ledger codes tested and live | 4 | IT | 1 Jul 2027 | | |
 | ☐ | 13 | No transition journals posted to closed periods | 5 | Financial Reporting Manager | 31 May 2027 | | |
-| ☐ | 14 | Specified-expense totals agreed to registers; allocation basis approved | 6 | Financial Controller | 31 Mar 2027 | | |
-| ☐ | 15 | Measure register complete; Historical EBITDA decision signed | 7 | CFO and Head of Investor Relations | 31 Mar 2027 | | |
+| ☐ | 14 | Specified-expense totals agreed to registers; allocation basis approved; impairment register or written nil obtained | 6 | Financial Controller | 31 Mar 2027 | | |
+| ☐ | 15 | Measure register complete, including ratio parts and period test; Historical EBITDA decision signed | 7 | CFO and Head of Investor Relations | 31 Mar 2027 | | |
 | ☐ | 16 | Tax effect and method obtained for adjusted profit after tax | 7 | Head of Tax | 31 Mar 2027 | | |
 | ☐ | 17 | September 2026 dry run complete and independently rebuilt | 10 | Financial Reporting Manager | 31 May 2027 | | |
 | ☐ | 18 | Cash flow differences between interest charged and paid explained | 9 | Financial Reporting Manager | 31 May 2027 | | |
@@ -690,20 +705,20 @@ Status: **N** not started, **P** in progress, **C** complete. The reviewer signs
 | ☐ | 21 | Expected effect of IFRS 18 disclosed in the June 2027 statements | 10 | Financial Controller | With those statements | | |
 | ☐ | 22 | December 2026, March 2027 and June 2027 sets complete, quarter and year to date | 10 | Financial Controller | 30 Sep 2027 | | |
 | | | **C. Every quarterly report in the first year** | | | Sep 2027 / Dec 2027 / Mar 2028 | | |
-| ☐ | 23 | New headings and both operating and pre-financing subtotals shown | 11, 12 | Financial Reporting Manager | 15 Oct 2027 / 15 Feb / 20 Apr 2028 | | |
+| ☐ | 23 | New headings and both operating and pre-financing subtotals shown | 11, 12 | Financial Reporting Manager | 15 Oct 2027 / 31 Jan / 14 Apr 2028 | | |
 | ☐ | 24 | Line reconciliation included: one for September, two for December and March | 11, 12 | Financial Reporting Manager | As above | | |
 | ☐ | 25 | Policy change described; MPM note included | 11, 12 | Financial Reporting Manager | As above | | |
 | ☐ | 26 | Cash flows start from operating profit; interest and dividends in new sections; cash agrees | 9, 11, 12 | Financial Reporting Manager | As above | | |
 | ☐ | 27 | Commentary and briefing cleared against the measure register | 7 | Head of Investor Relations | Before release | | |
-| ☐ | 28 | Half-year limited scope review obtained | 12 | CFO with auditors | Feb 2028 | | |
+| ☐ | 28 | Half-year limited scope review obtained | 12 | CFO with auditors | 14 Feb 2028 | | |
 | ☐ | 29 | PSX given one week's notice of the Board meeting; closed period declared | 14 | Company Secretary | 18 Oct 2027; then one week before each meeting | | |
-| ☐ | 30 | Approved, signed, announced and transmitted within the SECP and PSX limits | 14 | Company Secretary | 30 Oct 2027 / 29 Feb / 30 Apr 2028 | | |
+| ☐ | 30 | Approved, signed, announced and transmitted within the SECP and PSX limits | 14 | Company Secretary | 29 Oct 2027 / 24 Feb / 28 Apr 2028 | | |
 | | | **D. First annual statements** | | | | | |
 | ☐ | 31 | Restated 2027 comparatives in every statement and note | 13 | Financial Controller | 15 Sep 2028 | | |
 | ☐ | 32 | C3 reconciliation for 2027 agrees to the published IAS 1 statements | 13 | Financial Controller | 15 Sep 2028 | | |
 | ☐ | 33 | Specified-expenses note: rows add, totals agree, function lines described | 6, 13 | Financial Controller | 15 Sep 2028 | | |
 | ☐ | 34 | MPM note complete, with tax effects and comparatives | 7, 13 | Financial Controller | 15 Sep 2028 | | |
-| ☐ | 35 | Profit before taxation and profit for 2027 unchanged by restatement | 8, 13 | Financial Controller | 15 Sep 2028 | | |
+| ☐ | 35 | Profit for 2027 unchanged; profit before taxation unchanged except for any amount on Forms A5 and A6, shown separately | 8, 13 | Financial Controller | 15 Sep 2028 | | |
 | ☐ | 36 | No field marked To be sourced remains; open items closed or accepted by CFO | 14 | CFO | 15 Sep 2028 | | |
 
 ---
@@ -727,7 +742,8 @@ Status: **N** not started, **P** in progress, **C** complete. The reviewer signs
 | **Income taxes category** | Tax expense under IAS 12 only. Levies stay in operating | M9 |
 | **Indirect method** | Cash flow layout that starts from a profit figure and adjusts to cash. The start is now operating profit | Step 9 |
 | **Investing category** | Returns from cash, shares, T-bills and associates: assets that earn on their own. Vehicles do not qualify | M5a, M5b, M8 |
-| **Levy** | A charge by government that is not an income tax under IAS 12 | Tax and WWF checks |
+| **Levy** | A charge by government that is not an income tax under IAS 12 | Forms A5 and A6 |
+| **Minimum tax** | Tax due even when tax on taxable income is lower. ICAP splits it between income tax and levy | Form A5 |
 | **MPM** (management-defined performance measure) | A profit-type subtotal Saher publishes outside the financial statements to give management's view, and which IFRS neither lists nor requires | Step 7 |
 | **Nature** | What an expense is, such as staff cost, as opposed to what it was for | Step 6 |
 | **Operating category** | Everything that does not belong elsewhere, including unusual items | The default answer |
@@ -794,12 +810,48 @@ Use for each period in Table 16. Keep one block for the quarter and one for the 
 |---|---|---|---|---|
 | Tagged total less trial balance profit | Must be nil | | | |
 | Sum of reclassifications | Must be nil | | | |
-| Restated less published profit before taxation | Must be nil | | | |
+| Restated less published profit before taxation | Must be nil, or equal the total moved on Forms A5 and A6 | | | |
 | Restated less published profit for the period | Must be nil | | | |
 | Restated less published closing cash | Must be nil | | | |
 | Specified-expense rows less totals | Must be nil | | | |
 | Classifications agree to WP-03 | Yes / No | | | |
 | All exceptions closed or accepted | Yes / No | | | |
+
+**Form A5: Analysis of the tax charge (WP-03)**
+
+Choose one approach for minimum tax and apply it consistently:[^3] **(a) levy first**, where the amount on turnover or another gross base is a levy and only the excess is income tax; or **(b) income tax first**, where the amount on taxable income is income tax and only the excess is a levy. Approach used by Saher: To be sourced.
+
+| Component | Liability under the tax law | IAS 12 income tax | Levy | Excess expected to be adjusted against future tax? | Support |
+|---|---:|---:|---:|---|---|
+| Normal tax on taxable income | To be sourced | | | Not applicable | Tax computation |
+| Minimum tax | To be sourced | | | To be sourced, with forecast | Tax computation; recoverability assessment |
+| Final tax, including any on dividends or bank profit | To be sourced | | | Not applicable | Tax computation; regime for each income stream |
+| Super tax | To be sourced | | | Not applicable | Tax computation |
+| Prior-year tax | To be sourced | | | Not applicable | Assessment orders |
+| Deferred tax | To be sourced | | | Not applicable | Deferred tax working |
+| **Total** | **450** | To be sourced | To be sourced | | Must agree to the published charge |
+
+*Effect of any levy found: operating profit, the IFRS 18 subtotal and profit before taxation fall by the levy; taxation falls by the same amount; profit for the year does not change. ICAP's guidance dates from May 2024, so a levy still inside the 450 may be a mistake in the published IAS 1 statements. Send it through the error process first.*
+
+**Form A6: WPPF and WWF (WP-03)**
+
+| Question | WPPF | WWF |
+|---|---|---|
+| Amount (together 70) | To be sourced | To be sourced |
+| Governing law, and who receives the money | To be sourced. Identify any part that does not go to employees | To be sourced |
+| Deciding test | Is it profit-sharing for employee service? A statutory formula based on tax law does not take it out of IAS 19[^8] | Is it based on taxable profit [IAS 12.2]? If not, it is a levy |
+| Other guidance to weigh | ICAP section E2 uses the word levy for both funds, in a note on calculation.[^3] IAS 19 ranks above it | ICAP section E2 also calls it a levy[^3] |
+| Position until concluded | Operating, provisional **(judgement)** | Operating, provisional **(judgement)** |
+| If the position is confirmed | Include in employee benefits in Table 9; check it is not counted twice in the 1,150 | Do not include in employee benefits |
+| If it proves to be an income tax | Not expected **(judgement)** | Operating profit and profit before taxation rise by the amount; taxation rises equally; profit for the year does not change |
+| Head of Tax conclusion and date | | |
+| Auditors' conclusion and date | | |
+
+**Form A7: Specified expenses outside the operating category (WP-06)**
+
+| Statement line | Category | Specified expense | Amount | Source | Preparer | Reviewer |
+|---|---|---|---:|---|---|---|
+| To be sourced, or "none" | | | | | | |
 
 ---
 
@@ -809,8 +861,8 @@ Use for each period in Table 16. Keep one block for the quarter and one for the 
 |---|---|---|---|---|---|
 | 1 | Chart of accounts and codes | Table 3 | Financial Reporting Manager with IT | 15 January 2027 | Nothing can be mapped without it |
 | 2 | Sub-item amounts in cost of sales, distribution and administrative expenses | Table 5, M2–M4 | Financial Reporting Manager | 31 January 2027 | Mapping approval |
-| 3 | Split of WPPF and WWF, governing law and base | Table 5, M6a–M6b | Head of Tax | 31 January 2027 | Mapping approval |
-| 4 | Make-up of the 450 tax charge | Table 5, M9 | Head of Tax | 31 January 2027 | Mapping approval |
+| 3 | Split of WPPF and WWF, governing law, recipients and base | Form A6 | Head of Tax | 31 January 2027 | Mapping approval |
+| 4 | Make-up of the 450 tax charge; approach used for minimum tax | Form A5 | Head of Tax | 31 January 2027 | Mapping approval |
 | 5 | Split of 140 between deposits and T-bills; whether T-bills are cash equivalents | Table 5, M5a | Head of Treasury | 31 January 2027 | Line label and cash flow layout |
 | 6 | Split of 350 between running finance and term loan | Table 5, M7a | Head of Treasury | 31 January 2027 | Ledger tags |
 | 7 | Supplier credit terms, and any interest recognised | Table 5, M6c | Procurement and Head of Treasury | 31 January 2027 | Could change the category of the 25 |
@@ -828,12 +880,12 @@ Use for each period in Table 16. Keep one block for the quarter and one for the 
 
 | # | Item | Position used here | What could change | Decision or confirmation from |
 |---|---|---|---|---|
-| 1 | WPPF and WWF classification | Operating, provisional **(judgement)** | Any part that is an income tax leaves operating profit | Head of Tax; auditors |
-| 2 | Final tax or levy within the 450 | All IAS 12 tax **(judgement)** | Any levy moves into operating | Head of Tax |
+| 1 | WPPF and WWF classification | Operating, provisional **(judgement)** | WPPF: IAS 19 points firmly to operating.[^8] WWF: if an income tax, it leaves operating profit | Head of Tax; auditors |
+| 2 | Final tax or levy within the 450 | All IAS 12 tax **(judgement)** | Any final tax, or levy part of minimum tax, moves into operating and reduces profit before taxation | Head of Tax |
 | 3 | Exchange loss of 25 | Operating **(judgement)** | If interest was recognised on the payable, judge whether the loss relates to the purchase or the interest. It cannot be split [IFRS 18.B67] | Procurement; Head of Treasury |
 | 4 | Scrap sales line | Own line in operating **(judgement)** | Could be shown in revenue; operating profit is unaffected | Financial Controller |
 | 5 | No specified main business activity | Neither applies **(judgement)** | Would change several categories | Financial Controller; auditors |
-| 6 | IAS 36 impairment | None **(judgement)** | Would change the IFRS 18 subtotal | Financial Controller |
+| 6 | IAS 36 impairment | None **(judgement)**; 1,965 is conditional on written confirmation | Would change the IFRS 18 subtotal | Financial Controller |
 | 7 | Third balance sheet at 1 July 2026 | Not expected **(judgement)** | Required if the effect on it is material | Financial Controller; auditors |
 | 8 | Future of Historical EBITDA | Retire after the June 2027 results briefing **(judgement)** | If kept, Table 12 is needed for every period of use | CFO |
 | 9 | Loan covenant definitions and test dates | None assumed | Could require a separate covenant calculation | Head of Treasury; legal counsel |
@@ -841,7 +893,8 @@ Use for each period in Table 16. Keep one block for the quarter and one for the 
 | 11 | Condensed or complete quarterly statements | Condensed **(judgement)** | A complete set needs all IFRS 18 disclosures [IAS 34.9] | Financial Controller |
 | 12 | Interim MPM comparatives | Included **(judgement)** | Auditors may take a different view of extent | Auditors |
 | 13 | Allocation bases and sample size | Proposed in Steps 6 and 14 **(judgement)** | Different basis or size | Financial Controller |
-| 14 | Role titles and dates marked * | Proposed | Alignment with the reporting calendar | CFO |
+| 14 | Mixing nature and function lines | Reason given in Step 8 **(judgement)** | A different structure if not the most useful summary [IFRS 18.78] | Financial Controller; auditors |
+| 15 | Role titles and dates marked * | Proposed | Alignment with the reporting calendar | CFO |
 
 ---
 
@@ -851,12 +904,12 @@ Use for each period in Table 16. Keep one block for the quarter and one for the 
 
 | Document | Issuer | Date | Paragraphs used | Link |
 |---|---|---|---|---|
-| IFRS 18 *Presentation and Disclosure in Financial Statements* | IASB / IFRS Foundation | Issued April 2024; 2026 issued version | 2–5, 30–33, 37, 41, 43, 47, 49–50, 52–55, 59–61, 67–72, 75, 78, 81–83, 103, 117–125; B25–B26, B33, B46–B49, B51, B54, B65–B68, B82, B84, B113–B142; C1–C6 | [Open IFRS 18](https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html) |
+| IFRS 18 *Presentation and Disclosure in Financial Statements* | IASB / IFRS Foundation | Issued April 2024; 2026 issued version | 2–5, 30–33, 37, 41, 43, 47, 49–50, 52–55, 59–61, 67–72, 75, 78, 81–83, 103, 117–125; B25–B26, B33, B46–B49, B51, B54, B65–B68, B80, B82, B84–B85, B113–B142; C1–C6 | [Open IFRS 18](https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html) |
 | IAS 7 *Statement of Cash Flows* | IASB / IFRS Foundation | 2026 issued version | 14, 16–18, 20, 31, 33A, 34A, 35, 64 | [Open IAS 7](https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html) |
 | IAS 34 *Interim Financial Reporting* | IASB / IFRS Foundation | 2026 issued version | 8–11A, 15B, 16A, 20, 61 | [Open IAS 34](https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html) |
 | IAS 8 *Basis of Preparation of Financial Statements* | IASB / IFRS Foundation | 2026 issued version | 30–31 | [Open IAS 8](https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias8.html) |
 | IAS 12 *Income Taxes* | IASB / IFRS Foundation | 2026 issued version | 2 | [Open IAS 12](https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias12.html) |
-| IAS 19 *Employee Benefits* | IASB / IFRS Foundation | 2026 issued version | 19, 23 | [Open IAS 19](https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias19.html) |
+| IAS 19 *Employee Benefits* | IASB / IFRS Foundation | 2026 issued version | 19, 23, and agenda decision E2 (November 2010) | [Open IAS 19](https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias19.html) |
 | IFRS 16 *Leases* | IASB / IFRS Foundation | 2026 issued version | 6, 50 | [Open IFRS 16](https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs16.html) |
 
 **Other publications**
@@ -865,10 +918,10 @@ Use for each period in Table 16. Keep one block for the quarter and one for the 
 |---|---|---|---|---|
 | S.R.O. 2444(I)/2025, *Adoption of IFRS 18 and IFRS 19* | Securities and Exchange Commission of Pakistan | 12 December 2025 | Page 1 | [Open SECP page with the PDF](https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/) |
 | *Annual Financial Statements*, guidance on accounts under the Companies Act, 2017 | Securities and Exchange Commission of Pakistan | Undated web pages; read 16 December 2026 | Paragraphs on sections 223 and 237 | [Deadlines](https://www.secp.gov.pk/company-formation/running-a-company/accounts/); [approval, signature and half-year review](https://www.secp.gov.pk/?p=174) |
-| *PSX Regulations* (version dated 9 February 2026) | Pakistan Stock Exchange | 9 February 2026 | Regulations 5.6.4, 5.6.8 and 5.6.9, pages 55–56; 5.7A, pages 57–58; 5.9.2, page 59 | [Open PSX Regulations](https://www.psx.com.pk/psx/themes/psx/uploads/PSX-Regulations-February-09-2026_1.pdf) |
+| *PSX Regulations* (version dated 9 February 2026) | Pakistan Stock Exchange | 9 February 2026 | Regulation 5.6.1(a), page 54; 5.6.4, 5.6.8 and 5.6.9, pages 55–56; 5.7A, pages 57–58; 5.9.2, page 59 | [Open PSX Regulations](https://www.psx.com.pk/psx/themes/psx/uploads/PSX-Regulations-February-09-2026_1.pdf) |
 | *Correspondence Manual for Companies Listed on PSX* | Pakistan Stock Exchange | Amended up to 31 August 2026 | Forms 1, 3, 7 and 8, pages 6–7, 12–14 and 18–21; corporate briefing sessions, pages 59–62 | [Open PSX manual](https://www.psx.com.pk/psx/themes/psx/uploads/Correspondance-Manual-CM-final-version-01.pdf) |
 | *Reports of the Boards 2025*, Accounting Standards Board report | Institute of Chartered Accountants of Pakistan | 2025 | Pages 162–163 | [Open report](https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf) |
-| *IAS 12 Application Guidance on Accounting for Minimum Taxes and Final Taxes* | Institute of Chartered Accountants of Pakistan, Accounting Standards Board | May 2024 | Section D1, page 8 | [Open ICAP guidance](http://www.icap.net.pk/wp-content/uploads/2024/05/IAS-12-Application-Guidance-on-Accounting-for-Minimum-Taxes-and-Final-Taxes.pdf) |
+| *IAS 12 Application Guidance on Accounting for Minimum Taxes and Final Taxes* | Institute of Chartered Accountants of Pakistan, Accounting Standards Board | May 2024 | Sections B3 (page 4), C1–C3, D1 (page 8) and E2 (page 9) | [Open ICAP guidance](http://www.icap.net.pk/wp-content/uploads/2024/05/IAS-12-Application-Guidance-on-Accounting-for-Minimum-Taxes-and-Final-Taxes.pdf) |
 | Agenda decision, *Scope of the Requirement to Disclose Expenses by Nature (IFRS 18)* | IFRS Interpretations Committee | April 2026 | Pages 1–2 | [Open decision](https://www.ifrs.org/content/dam/ifrs/supporting-implementation/agenda-decisions/2026/scope-of-the-requirement-to-disclose-expenses-by-nature-apr-26.pdf) |
 | *IFRIC Update November 2026*, with December 2026 addendum | IFRS Interpretations Committee | November–December 2026 | Addendum: Agenda Papers 5 and 9 | [Open IFRIC Update](https://www.ifrs.org/news-and-events/updates/ifric/2026/ifric-update-november-2026/) |
 
@@ -876,11 +929,12 @@ Use for each period in Table 16. Keep one block for the quarter and one for the 
 
 [^1]: SECP, S.R.O. 2444(I)/2025, 12 December 2025, p. 1. The adoption followed consultation and a recommendation by ICAP's Accounting Standards Board: ICAP, *Reports of the Boards 2025*, pp. 162–163.
 [^2]: SECP, *Annual Financial Statements* web pages, paragraphs on sections 223 and 237 of the Companies Act, 2017: 30 days for the first and third quarters, 60 days for the second, limited scope review of cumulative half-year figures, approval by the Board and signature by the chief executive, a director and the chief financial officer; annual statements laid within 120 days of the year end.
-[^3]: ICAP Accounting Standards Board, *IAS 12 Application Guidance on Accounting for Minimum Taxes and Final Taxes*, May 2024, section D1, p. 8.
+[^3]: ICAP Accounting Standards Board, *IAS 12 Application Guidance on Accounting for Minimum Taxes and Final Taxes*, May 2024, section B3, p. 4, and sections C1–C3 (minimum tax: split and the two approaches); section D1, p. 8 (final tax is a levy); section E2, p. 9 (WPPF and WWF).
 [^4]: IFRS Interpretations Committee, agenda decision *Scope of the Requirement to Disclose Expenses by Nature (IFRS 18)*, April 2026, p. 1.
 [^5]: IFRS Interpretations Committee, *IFRIC Update November 2026*, December 2026 addendum, "Management-defined Performance Measures—Public Communications (IFRS 18)", Agenda Paper 9.
 [^6]: IFRS Interpretations Committee, *IFRIC Update November 2026*, December 2026 addendum, "Presentation of Operating Expenses (IFRS 18)", Agenda Paper 5.
-[^7]: PSX, *PSX Regulations*, 9 February 2026: 5.6.4, pp. 55–56 (closed period); 5.6.8 and 5.6.9, p. 56 (results, quarterly accounts within the Companies Act limit, annual report 21 days before the meeting); 5.7A, pp. 57–58 (corporate briefing session); 5.9.2, p. 59 (one week's notice). PSX, *Correspondence Manual*, amended up to 31 August 2026: pp. 18–21 (contents of the quarterly announcement; 30- and 60-day limits; fine of Rs 5,000 for each day late); p. 61 (briefing presentation published one day before).
+[^7]: PSX, *PSX Regulations*, 9 February 2026: 5.6.1(a), p. 54 (PSX to be told before anyone else); 5.6.4, pp. 55–56 (closed period); 5.6.8 and 5.6.9, p. 56 (results, quarterly accounts within the Companies Act limit, annual report 21 days before the meeting); 5.7A, pp. 57–58 (corporate briefing session, with a four-year comparison); 5.9.2, p. 59 (one week's notice). PSX, *Correspondence Manual*, amended up to 31 August 2026: pp. 18–21 (contents of the quarterly announcement; 30- and 60-day limits; fine of Rs 5,000 for each day late); p. 61 (briefing presentation published one day before). PSX lists a later version of the Regulations, updated on 23 September 2026; see "Could not verify".
+[^8]: IFRS Interpretations Committee, agenda decision *IAS 19 Employee Benefits—Accounting for a statutory employee profit-sharing arrangement*, November 2010, reproduced as E2 in the 2026 issued text of IAS 19.
 
 ---
 
@@ -890,10 +944,11 @@ The paragraphs cited from IFRS 18, IAS 7, IAS 34, IAS 8, IAS 12, IAS 19 and IFRS
 
 | # | Point | What we relied on | Effect on this manual |
 |---|---|---|---|
-| 1 | ICAP *Reports of the Boards 2025*, pp. 162–163, and ICAP's tax guidance, p. 8 | Both links were opened again, but the text could not be read in this session. The statements rest on the checks recorded for the CFO paper | Background, and one question for the Head of Tax. No figure depends on them |
-| 2 | PSX rule changes after the versions used (Regulations of 9 February 2026; Correspondence Manual to 31 August 2026) | Those two versions | Company Secretary to check for updates before the October 2027 report |
-| 3 | How long transition records must be kept by law | Not researched | No period is stated. Follow company policy until confirmed |
-| 4 | Page references in the ICAP assignment brief (pp. 5–8 and 11) | The PDF was not available. Figures come from the project file and agree with the CFO paper | None on the figures; page numbers cannot be given |
-| 5 | IAS 12 status, split and governing law for WPPF and WWF | CFO paper | Classification is provisional |
-| 6 | Saher's loan agreement | Not provided | No covenant procedure is included |
-| 7 | Saher's ledger, registers, tax computation and quarterly reports | Not provided | Templates are blank where marked To be sourced |
+| 1 | ICAP *Reports of the Boards 2025*, pp. 162–163 | The check recorded for the CFO paper; the text could not be re-read | Background only |
+| 2 | ICAP tax guidance, May 2024: full text of sections B3, C1–C3, D1 and E2 | Search extracts of the final guidance, the full ICAP exposure draft, and the CFO paper's record of pages 4, 8 and 9. An independent reviewer also reports reading these sections | Supports Forms A5 and A6. It could change the operating profit and profit before taxation subtotals if the forms find a levy |
+| 3 | *PSX Regulations* as updated on 23 September 2026 | The version of 9 February 2026, and the Correspondence Manual to 31 August 2026. The later version exists but its text could not be read here. An independent reviewer reports that 5.6.4 is unchanged | Company Secretary to confirm 5.6.1(a), 5.6.4, 5.6.8, 5.6.9, 5.7A and 5.9.2, and their pages, in the current version |
+| 4 | How long transition records must be kept by law | Not researched | No period is stated. Follow company policy until confirmed |
+| 5 | Page references in the ICAP assignment brief (pp. 5–8 and 11) | The PDF was not available. Table 5 was checked against the company data supplied from the brief, which agrees with the CFO paper | Page numbers cannot be given, and completeness has not been checked against the PDF itself |
+| 6 | IAS 12 status, split and governing law for WPPF and WWF | CFO paper | Classification is provisional |
+| 7 | Saher's loan agreement | Not provided | No covenant procedure is included |
+| 8 | Saher's ledger, registers, tax computation and quarterly reports | Not provided | Templates are blank where marked To be sourced |
