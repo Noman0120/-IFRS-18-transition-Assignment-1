@@ -3,7 +3,7 @@
 **For:** Financial Reporting Manager and the accountants who prepare Saher's quarterly and annual financial statements<br>
 **Read with:** *IFRS 18: What Changes for Saher Distributors Limited and What We Need to Decide* (the CFO paper, 16 December 2026)<br>
 **Date:** 16 December 2026<br>
-**Status:** Draft for review
+**Status:** Final
 
 *Saher Distributors Limited is a fictional company. All amounts are in Rs million. Figures come from the assignment brief or are calculated from it with the working shown. Information we do not have is marked **To be sourced**. Points marked **(judgement)** are positions taken in the CFO paper, or practical choices made in this manual, and not rules stated in a standard. Role titles are the ones proposed in the CFO paper and still need the CFO's confirmation.*
 
