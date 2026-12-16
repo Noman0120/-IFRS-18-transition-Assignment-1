@@ -11,39 +11,36 @@
 
 ## 1. Executive summary
 
-IFRS 18 replaces IAS 1. It changes where income and expenses appear in the statement of profit or loss, not how they are measured. Saher's profit for the year stays at 1,060. Operating profit falls from 1,845 to 1,665, because bank profit, T-bill income and dividends can no longer sit inside it.
+IFRS 18 replaces IAS 1. It changes where income and expenses appear, not how they are measured. Saher's profit stays at 1,060, but operating profit falls from 1,845 to 1,665 because bank profit, T-bill income and dividends move out of it.
 
-That matters most for the term loan. If the lender tests EBITDA built from the new operating profit, headroom over the 4 times covenant shrinks from 505 to 325. The covenant is still met, but more than a third of the cushion goes without any change in trading.
-
-The comparative year, ending 30 June 2027, is already almost half over. Data capture is therefore a task for now, not for 2028.
+The term loan is the main concern. If the lender tests EBITDA built on the new operating profit, headroom falls from 505 to 325. The covenant is still met, but more than a third of the cushion goes with no change in trading. The comparative year is already almost half over, so data capture must start now.
 
 **Table 1: Impact at a glance (based on the year ended 30 June 2026)**
 
-| Question | Today (IAS 1) | Under IFRS 18 | Change |
-|---|---|---|---|
-| First annual statements | – | Year ending 30 June 2028 | – |
-| Comparative year to restate | – | Year ending 30 June 2027 | – |
-| First quarterly report | – | Quarter ending 30 September 2027 | – |
-| Operating profit | 1,845 | 1,665 | (180) |
-| EBITDA | 2,145 | 1,965 | (180) |
-| Interest cover (covenant minimum 4.00 times) | 5.23 times | 4.79 times | (0.44) times |
-| EBITDA headroom over covenant | 505 | 325 | (180) |
-| Net operating cash flow | As reported | 220 higher | +220 |
-| Profit before taxation | 1,510 | 1,510 | Nil |
-| Profit for the year | 1,060 | 1,060 | Nil |
+| Item | Today (IAS 1) | Under IFRS 18 |
+|---|---|---|
+| First reports | – | Quarter to 30 September 2027; year to 30 June 2028 |
+| Comparative year to restate | – | Year to 30 June 2027 |
+| Operating profit | 1,845 | 1,665 (down 180) |
+| EBITDA | 2,145 | 1,965 (down 180) |
+| Interest cover (minimum 4.00 times) | 5.23 times | 4.79 times |
+| Covenant headroom | 505 | 325 (down 180) |
+| Operating cash flow | As reported | 220 higher; total cash unchanged |
+| Profit for the year | 1,060 | 1,060 (no change) |
+| **Key actions** | | **Confirm covenant wording, approve classifications, tag data, settle investor measures** |
 
-**Decisions needed from you by 31 January 2027**
+**Decisions needed from you**
 
-1. Instruct legal counsel to confirm how the loan agreement defines EBITDA and finance costs.
-2. Approve the proposed classifications in Table 3, so that they can be taken to the auditors.
-3. Approve the tagging of transactions from 1 July 2026 under the new categories.
-4. Decide whether investors will continue to see today's EBITDA, the new figure, or both for a transition period.
+1. **By 31 January 2027:** instruct counsel to confirm the loan agreement's EBITDA and finance cost definitions.
+2. **By 31 January 2027:** approve the classifications in Table 3.
+3. **By 31 January 2027:** approve tagging of transactions from 1 July 2026.
+4. **By 31 March 2027:** decide to retire today's EBITDA before the first IFRS 18 period.
 
 ---
 
 ## 2. Why IFRS 18 was introduced and where Pakistan stands
 
-IAS 1 left companies free to choose their own subtotals. When the IASB looked at 100 companies, more than 60 reported an operating profit, and they used at least nine methods to arrive at it.[^1] Saher is a good example: its operating profit includes returns on surplus cash, which another distributor might show lower down. IFRS 18 fixes the definition so that investors can compare companies from the same starting point.
+IAS 1 left companies free to choose their own subtotals. When the IASB looked at 100 companies, more than 60 reported an operating profit, and they used at least nine methods to arrive at it.[^1] Saher is a good example: its operating profit includes returns on surplus cash, which another distributor might show lower down. IFRS 18 sets what operating profit contains [IFRS 18.70], so investors can compare companies from the same starting point.
 
 The standard applies to annual periods beginning on or after 1 January 2027 [IFRS 18.C1] and supersedes IAS 1 [IFRS 18.C8].
 
@@ -99,7 +96,9 @@ Different rules apply to companies whose main business includes investing in ass
 
 A management-defined performance measure (MPM) is a subtotal of income and expenses used in public communications to give management's view of overall performance, unless IFRS Accounting Standards already list or require it [IFRS 18.117–118]. Investor presentations count as public communications [IFRS 18.B119].
 
-Each MPM must be explained in a single note, reconciled to the closest IFRS subtotal, and shown with the tax effect of each reconciling item [IFRS 18.122–123]. The same disclosures are required in interim reports [IAS 34.16A(m)]. Figures that now appear only in a briefing pack would move into the audited annual statements.
+Each MPM must be explained in a single note, reconciled to the closest IFRS subtotal, and shown with the tax effect of each reconciling item [IFRS 18.122–123]. The same disclosures are required in interim reports [IAS 34.16A(m)]. Figures that now appear only in a briefing pack would move into the notes to the financial statements, and so, in our view, within the scope of the audit **(judgement)**.
+
+Timing matters here. Normally only communications about the current period count. But a company that routinely issues them after its financial statements must look at those for the previous period [IFRS 18.B121]. The exception is where there is evidence that the measure will not be used for the current period [IFRS 18.B122].
 
 ### 4.3 Grouping and disaggregation
 
@@ -136,7 +135,7 @@ The indirect cash flow statement now starts from operating profit [IAS 7.18(b)].
 Three of these judgements have a credible alternative.
 
 - **Exchange loss (25).** If the supplier gave extended credit and Saher recognised interest on the payable, judgement would be needed on whether the loss relates to the purchase or the interest. The loss cannot be split between the two [IFRS 18.B67]. The brief mentions no such interest, so we treat the whole amount as operating.
-- **WPPF and WWF (70).** We see these as statutory charges linked to employee welfare and not as income tax. If Saher's policy or its auditors treat either one as an IAS 12 tax, that part would move to the income taxes category and operating profit would rise.
+- **WPPF and WWF (70).** We have assumed that neither is an income tax under IAS 12. The brief does not say how Saher accounts for them. If Saher's policy or its auditors treat either one as an IAS 12 tax, that part would move to the income taxes category and operating profit would rise.
 - **Scrap sales (100).** Operating profit is the same whether they are shown within revenue or as separate income. Only the line changes.
 
 ### 5.2 Restated statement
@@ -208,7 +207,7 @@ Operating cash flow that is 220 higher will look like an improvement. It is not 
 
 *Bridge: 2,145 − 140 (deposits and T-bills) − 40 (dividends) = 1,965.*
 
-IFRS 18 does not define EBITDA. It does list "operating profit before depreciation, amortisation and impairments within the scope of IAS 36" as a subtotal that is not an MPM [IFRS 18.118(b)]. On the information we have, 1,965 meets that description, as the brief mentions no IAS 36 impairment **(judgement)**. The inventory write-down of 45 is not such an impairment.
+The term EBITDA does not appear in the issued text of IFRS 18. The standard does list "operating profit before depreciation, amortisation and impairments within the scope of IAS 36" as a subtotal that is not an MPM [IFRS 18.118(b)]. On the information we have, 1,965 meets that description, as the brief mentions no IAS 36 impairment **(judgement)**. The inventory write-down of 45 is not such an impairment.
 
 The label needs care. EY's guidance, drawing on the Basis for Conclusions, says the IASB chose not to call this subtotal EBITDA because operating profit leaves out investing income that some users regard as earnings. The label could still be accurate where a company has no investing income.[^6] Saher has 255 of it. We therefore recommend the fuller description in the financial statements **(judgement)**.
 
@@ -246,9 +245,17 @@ Timing also matters. If the covenant is tested on quarterly accounts, the first 
 
 Saher's two briefing measures need different treatment.
 
-**EBITDA.** If Saher keeps quoting 2,145, that figure includes investment income and no longer matches the listed subtotal. It would be an MPM needing full note disclosure, with the 180 as reconciling items **(judgement)**. Moving to the 1,965 basis avoids the note but needs a clear explanation of the drop.
+**EBITDA: retire the old figure.** Today's measure of 2,145 includes investment income, so it does not match the listed subtotal. If Saher quotes it publicly for an IFRS 18 period, it would be an MPM and need full note disclosure, with the 180 as reconciling items [IFRS 18.117–119, 123] **(judgement)**. Showing it "alongside" the new figure does not avoid this. The listed subtotal of 1,965 is not an MPM.
 
-**Adjusted profit after tax.** This is an MPM on either approach, because it appears in investor briefings and is not a listed or required subtotal [IFRS 18.117–119] **(judgement)**. It must be reconciled to profit for the year, with the tax on the vehicle gain shown separately [IFRS 18.123(c)–(d)].
+We recommend a clean change in three steps:
+
+1. **Show the bridge once.** Use the results briefing for the year ending 30 June 2027, which is still an IAS 1 period, to show both figures and the reconciliation between them.
+2. **Say that it is the last time.** State in that briefing that the old measure will not be used again, and record management's decision. This is the evidence that [IFRS 18.B122] looks for if Saher's briefings follow the accounts.
+3. **Use only the new basis** from the quarter ending 30 September 2027.
+
+If you prefer to keep the old figure for longer, that is permitted, but the MPM note must then be prepared for each period in which it is used.
+
+**Adjusted profit after tax.** This will be an MPM for as long as Saher reports it, because it appears in investor briefings and is not a listed or required subtotal [IFRS 18.117–119] **(judgement)**. It must be reconciled to profit for the year, with the tax on the vehicle gain shown separately [IFRS 18.123(c)–(d)].
 
 **Table 8: Adjusted profit after tax (illustrative)**
 
@@ -256,14 +263,14 @@ Saher's two briefing measures need different treatment.
 |---|---:|
 | Profit for the year | 1,060.0 |
 | Less gain on disposal of delivery vehicles | (30.0) |
-| Add back tax on the gain **(illustrative)** | 8.9 |
-| **Adjusted profit after tax (illustrative)** | **1,038.9** |
+| Add back tax on the gain **(illustrative)** | 9.4 |
+| **Adjusted profit after tax (illustrative)** | **1,039.4** |
 
-*Assumption: tax at Saher's overall rate, 450 ÷ 1,510 = 29.8%, as a simple pro rata allocation [IFRS 18.B141(b)]. The brief gives no tax figure for the gain. The actual amount must come from the tax computation.*
+*Assumption: tax at 450 ÷ (1,510 − 75) = 31.4%, a pro rata allocation [IFRS 18.B141(b)]. The associate's 75 is left out of the base because a share of an associate's profit is normally stated after the associate's own tax. 30 × 31.4% = 9.4. The brief gives no tax figure for the gain, so the actual amount must come from the tax computation.*
 
 In December 2026 an IFRS Interpretations Committee agenda decision was published that helps separate public from private material. It concluded that confidential presentations to a small number of identifiable investors, protected against redistribution, are not public communications.[^7] A confidential covenant certificate sent to the lender should not, on similar reasoning, create an MPM **(judgement)**. A briefing to the market would.
 
-The message to investors should be short: profit, cash and dividends are unaffected by the new format. Operating profit no longer includes investment income, which is shown separately beneath it. Show the 180 bridge once, early, and alongside the old figure.
+The message to investors should be short: profit, cash and dividends are unaffected by the new format. Operating profit no longer includes investment income, which is shown separately beneath it. The 180 difference is a change of presentation and will have been explained in the final IAS 1 briefing.
 
 ---
 
@@ -278,17 +285,17 @@ The order matters. Covenant wording and classifications come first, because the 
 | 1 | High | Obtain a written legal reading of the EBITDA and finance cost definitions, and any frozen GAAP clause | Decides whether headroom is 505 or 325 | Head of Treasury with legal counsel | 31 January 2027 | Loan agreement |
 | 2 | High | Approve a classification paper covering Table 3 and the main business activity conclusion | Every later step uses these answers, and the evidence must be on file | Financial Controller; approved by CFO | 31 January 2027 | None |
 | 3 | High | Tag bank profit, dividends, interest, exchange differences and disposal gains in the ledger from 1 July 2026 | The comparative year is already running, and late analysis will be slower and less reliable | Financial Reporting Manager with IT | 28 February 2027 | Action 2 |
-| 4 | High | Agree the covenant calculation with the lender in writing | Avoids a dispute at the first test on IFRS 18 figures | CFO and Head of Treasury | 31 May 2027 | Action 1 |
-| 5 | Medium | Split depreciation, amortisation, employee benefits and write-downs by function | Required by [IFRS 18.83]; only totals are available to us today | Cost Accounting Manager with HR | 31 March 2027 | None |
-| 6 | Medium | Obtain the auditors' written view on the judgements, labels and MPMs | MPMs will be within the audited annual statements | Financial Controller | 30 April 2027 | Action 2 |
-| 7 | Medium | Decide the future of both investor measures and draft the MPM note | Determines what must be reconciled and disclosed | CFO and Head of Investor Relations | 30 April 2027 | Action 2 |
-| 8 | High | Complete a dry run of the September 2026 quarter, including the line-by-line reconciliation | It is the first comparative to be published | Financial Reporting Manager | 31 May 2027 | Actions 3 and 6 |
-| 9 | Medium | Take the new format, covenant position and investor message to the Audit Committee | Gives those charged with governance time to challenge before publication | CFO | 30 June 2027 | Actions 4, 6, 7 and 8 |
-| 10 | Medium | Restate the full year to 30 June 2027 and prepare the reconciliation | Required comparative for the 2028 annual statements | Financial Controller | 30 September 2027 | Actions 3 and 5 |
+| 4 | High | Decide and record the retirement of today's EBITDA, and draft the MPM note for adjusted profit after tax | The record is needed before the 2027 results briefing, or the old measure may have to be disclosed | CFO and Head of Investor Relations | 31 March 2027 | Action 2 |
+| 5 | High | Obtain the auditors' written view on the judgements, labels and MPMs | A later disagreement would mean restating published quarterly figures | Financial Controller | 30 April 2027 | Actions 2 and 4 |
+| 6 | High | Agree the covenant calculation with the lender in writing | Avoids a dispute at the first test on IFRS 18 figures | CFO and Head of Treasury | 31 May 2027 | Action 1 |
+| 7 | High | Complete a dry run of the September 2026 quarter, including the line-by-line reconciliation | It is the first comparative to be published | Financial Reporting Manager | 31 May 2027 | Actions 3 and 5 |
+| 8 | Medium | Split depreciation, amortisation, employee benefits and write-downs by function | Required by [IFRS 18.83]; only totals are available to us today | Cost Accounting Manager with HR | 31 March 2027 | None |
+| 9 | Medium | Take the new format, covenant position and investor message to the Audit Committee | Gives those charged with governance time to challenge before publication | CFO | 30 June 2027 | Actions 4 to 7 |
+| 10 | Medium | Restate the full year to 30 June 2027 and prepare the reconciliation | Required comparative for the 2028 annual statements | Financial Controller | 30 September 2027 | Actions 3 and 8 |
 
 We do not recommend building a new reporting system. For a business of this shape, the change can probably be handled with extra ledger codes and a revised reporting template **(judgement)**, subject to IT confirming the ledger's capacity under action 3.
 
-If only one action is taken this month, it should be the first. Every other item is within management's control. The covenant also depends on someone else's agreement.
+If only one action is taken this month, it should be the first. The covenant is the one item with a direct financial consequence, and settling it needs the lender's agreement as well as ours.
 
 ---
 
@@ -303,10 +310,11 @@ If only one action is taken this month, it should be the first. Every other item
 | 5 | Whether the T-bills are cash equivalents | Affects the line and label, not the category | Investing either way | Treasury: **confirm** |
 | 6 | Any IAS 36 impairment in the function lines | Would be added back in the listed subtotal | None mentioned in the brief; treated as nil **(judgement)** | Financial Controller: **confirm** |
 | 7 | Split of depreciation, amortisation, employee benefits and write-downs by function | Required disclosure | Totals only available | Cost Accounting: **provide** |
-| 8 | Tax on the 30 vehicle gain | Required for the MPM note | 8.9 **(illustrative)** | Head of Tax: **provide** |
+| 8 | Tax on the 30 vehicle gain | Required for the MPM note | 9.4 **(illustrative)** | Head of Tax: **provide** |
 | 9 | Third balance sheet at 1 July 2026 | Needed only if retrospective application has a material effect on that balance sheet [IFRS 18.37] | Not expected, as the changes are mainly to profit or loss **(judgement)**; no balance sheet was provided | Financial Controller and auditors: **confirm** |
-| 10 | Future investor measures | Determines the MPM note | Recommend the listed subtotal; show the old figure alongside for one year | CFO: **decide** |
+| 10 | Future of today's EBITDA | Public use in any IFRS 18 period would require the MPM note | Retire it after the 2027 results briefing **(judgement)** | CFO: **decide** |
 | 11 | Role titles in Table 9 | The brief names no finance team roles | Proposed titles | CFO: **confirm** |
+| 12 | Whether investor briefings are held before or after the accounts are issued | Decides whether the previous period's briefing counts when identifying MPMs [IFRS 18.B121] | Plan works in either case | Investor Relations: **confirm** |
 
 ---
 
@@ -316,7 +324,7 @@ If only one action is taken this month, it should be the first. Every other item
 
 | Document | Issuer | Date | Paragraphs used | Link |
 |---|---|---|---|---|
-| IFRS 18 *Presentation and Disclosure in Financial Statements* | IASB / IFRS Foundation | Issued April 2024; 2026 issued version | 31, 37, 47, 49–50, 52–55, 59–61, 67, 69, 78, 83, 117–119, 122–123; B25, B33, B46–B49, B51, B54, B65, B67, B119, B141; C1–C5, C8 | [Open IFRS 18](https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html) |
+| IFRS 18 *Presentation and Disclosure in Financial Statements* | IASB / IFRS Foundation | Issued April 2024; 2026 issued version | 31, 37, 47, 49–50, 52–55, 59–61, 67, 69–70, 78, 83, 117–119, 122–123; B25, B33, B46–B49, B51, B54, B65, B67, B119, B121–B122, B141; C1–C5, C8 | [Open IFRS 18](https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html) |
 | IAS 7 *Statement of Cash Flows*, as amended by IFRS 18 | IASB / IFRS Foundation | 2026 issued version | 18(b), 33A, 34A, 64 | [Open IAS 7](https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html) |
 | IAS 34 *Interim Financial Reporting*, as amended by IFRS 18 | IASB / IFRS Foundation | 2026 issued version | 16A(m), 20(b) | [Open IAS 34](https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html) |
 
