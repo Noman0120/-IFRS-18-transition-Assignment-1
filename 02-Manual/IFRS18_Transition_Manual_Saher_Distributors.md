@@ -55,7 +55,7 @@ Use the year ended 30 June 2026 as the practice run. It will not be a comparativ
 
 IFRS 18 applies to annual periods beginning on or after 1 January 2027 [IFRS 18.C1]. The SECP has notified it in Pakistan from the same date, replacing IAS 1.[^1] Saher's first IFRS 18 year therefore starts on 1 July 2027. The year to 30 June 2027 is still published under IAS 1, then restated as the comparative [IFRS 18.31, C2].
 
-Listed companies must transmit first- and third-quarter statements to the SECP within 30 days of the quarter end, and second-quarter statements within 60 days.[^2] The internal dates below leave a margin before those limits.
+Listed companies must transmit first- and third-quarter statements to the SECP within 30 days of the quarter end, and second-quarter statements within 60 days.[^2] The Pakistan Stock Exchange (PSX) applies the same limits and also needs at least one week's notice of the Board meeting that considers the accounts.[^7] The internal dates below leave a margin before those limits.
 
 **Table 2: Transition timetable**
 
@@ -80,6 +80,8 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 | 30 September 2027 | **First IFRS 18 quarter ends** | | | | | |
 | **First IFRS 18 year** | | | | | | |
 | Oct 2027 | Prepare quarterly report / review / Audit Committee and Board approval | 11, 14 | Financial Reporting Manager / CFO with auditors / CFO and Company Secretary | WP-11 | 15 / 20 / 25 October 2027 | SECP limit 30 October 2027 |
+| Oct 2027 | Give PSX notice of the Board meeting and declare the closed period | 14 | Company Secretary | PUCARS notice | 18 October 2027 at the latest | Board approval on 25 October 2027 |
+| Oct–Nov 2027 | Corporate briefing session on the year to 30 June 2027, within 30 days of the annual general meeting | 7 | Head of Investor Relations | Cleared presentation | Set by the meeting date | Last use of Historical EBITDA |
 | Jan–Feb 2028 | Half-year report to 31 December 2027 | 12 | Financial Reporting Manager | WP-12 | 15 February 2028* | SECP limit 29 February 2028 |
 | Apr 2028 | Nine-month report to 31 March 2028 | 12 | Financial Reporting Manager | WP-12 | 20 April 2028* | SECP limit 30 April 2028 |
 | May 2028 | Build draft annual statements on nine-month figures | 13 | Financial Controller | WP-13 shell | 31 May 2028* | First annual statements |
@@ -339,7 +341,7 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 4. Complete Table 11 for each MPM. The Head of Tax supplies the tax effect and its method [IFRS 18.123(d)–(e), B141].
 5. Put all MPMs in one note, with the statement that they give management's view and may not be comparable with other companies' measures [IFRS 18.122].
 6. Record the CFO's decision to retire Historical EBITDA after the June 2027 results briefing. That record is the evidence needed under [IFRS 18.B122].
-7. Have Investor Relations clear every later publication against Table 10 before release.
+7. Have Investor Relations clear every later publication against Table 10 before release. Include the presentation for the yearly corporate briefing session. PSX requires it to be published at least a day before the session,[^7] so treat its figures as public communications **(judgement)**. The 2027 session will probably fall inside the first IFRS 18 year. Label each figure with its period, and state that Historical EBITDA is being shown for the last time.
 
 **Table 10: Measure register (WP-07)**
 
@@ -535,7 +537,8 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 5. Describe the change in accounting policy and its effect [IAS 34.16A(a)].
 6. Include the MPM note, with the September 2026 comparative **(judgement)**.
 7. Explain in the commentary that investment income now appears below operating profit and that cash is unaffected.
-8. Review, approve and transmit on the dates in Table 2.
+8. Finish the primary statements before the Board meets. The PSX results announcement carries the statements of profit or loss, financial position, changes in equity and cash flows,[^7] so the new format becomes public with the announcement, not with the full report.
+9. Review, approve and transmit on the dates in Table 2.
 
 **Table 17: What the first-year quarterly reports need**
 
@@ -605,7 +608,8 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 4. Include the specified-expenses note and the MPM note, both with comparatives.
 5. Update the accounting policies and describe the transition, including the nature and amount of reclassifications [IFRS 18.33, C2].
 6. Check the balance sheet lines against [IFRS 18.103], including separate goodwill if there is any.
-7. Agree the four quarters to the year. Investigate any classification that changed along the way.
+7. Send the annual report to PSX at least 21 days before the annual general meeting.[^7]
+8. Agree the four quarters to the year. Investigate any classification that changed along the way.
 
 **Output/evidence.** WP-13: annual statements cross-referenced to working papers, with a completed disclosure checklist.
 
@@ -626,7 +630,8 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 3. **Financial Controller:** compare classifications with WP-03 and the CFO paper; review open items; confirm no **To be sourced** field remains in anything to be published.
 4. **CFO:** approve judgements, the MPM note and the commentary.
 5. **Audit Committee and Board:** approve before publication. The chief executive, a director and the CFO sign quarterly statements.[^2]
-6. Where the preparer is also the manager, appoint another reviewer. Nobody signs off their own work.
+6. **Company Secretary:** give PSX at least one week's notice of the Board meeting. Declare the closed period, which starts when the draft results go to the Board and ends once they are public.[^7] Send the results to PSX before anyone else.
+7. Where the preparer is also the manager, appoint another reviewer. Nobody signs off their own work.
 
 **Table 19: Evidence file**
 
@@ -650,7 +655,7 @@ Listed companies must transmit first- and third-quarter statements to the SECP w
 
 **Owner.** CFO. **Deadline.** Before each publication date in Table 2.
 
-**Applicable requirement.** Section 237 of the Companies Act, 2017, as described by the SECP, for quarterly approval and signature.[^2] The review levels are an internal control **(judgement)**.
+**Applicable requirement.** Section 237 of the Companies Act, 2017, as described by the SECP, for quarterly approval and signature.[^2] PSX Regulations 5.6.4, 5.6.8, 5.6.9 and 5.9.2 for notices, closed periods and results.[^7] The review levels are an internal control **(judgement)**.
 
 ---
 
@@ -691,14 +696,15 @@ Status: **N** not started, **P** in progress, **C** complete. The reviewer signs
 | ☐ | 26 | Cash flows start from operating profit; interest and dividends in new sections; cash agrees | 9, 11, 12 | Financial Reporting Manager | As above | | |
 | ☐ | 27 | Commentary and briefing cleared against the measure register | 7 | Head of Investor Relations | Before release | | |
 | ☐ | 28 | Half-year limited scope review obtained | 12 | CFO with auditors | Feb 2028 | | |
-| ☐ | 29 | Approved, signed and transmitted within the SECP limit | 14 | Company Secretary | 30 Oct 2027 / 29 Feb / 30 Apr 2028 | | |
+| ☐ | 29 | PSX given one week's notice of the Board meeting; closed period declared | 14 | Company Secretary | 18 Oct 2027; then one week before each meeting | | |
+| ☐ | 30 | Approved, signed, announced and transmitted within the SECP and PSX limits | 14 | Company Secretary | 30 Oct 2027 / 29 Feb / 30 Apr 2028 | | |
 | | | **D. First annual statements** | | | | | |
-| ☐ | 30 | Restated 2027 comparatives in every statement and note | 13 | Financial Controller | 15 Sep 2028 | | |
-| ☐ | 31 | C3 reconciliation for 2027 agrees to the published IAS 1 statements | 13 | Financial Controller | 15 Sep 2028 | | |
-| ☐ | 32 | Specified-expenses note: rows add, totals agree, function lines described | 6, 13 | Financial Controller | 15 Sep 2028 | | |
-| ☐ | 33 | MPM note complete, with tax effects and comparatives | 7, 13 | Financial Controller | 15 Sep 2028 | | |
-| ☐ | 34 | Profit before taxation and profit for 2027 unchanged by restatement | 8, 13 | Financial Controller | 15 Sep 2028 | | |
-| ☐ | 35 | No field marked To be sourced remains; open items closed or accepted by CFO | 14 | CFO | 15 Sep 2028 | | |
+| ☐ | 31 | Restated 2027 comparatives in every statement and note | 13 | Financial Controller | 15 Sep 2028 | | |
+| ☐ | 32 | C3 reconciliation for 2027 agrees to the published IAS 1 statements | 13 | Financial Controller | 15 Sep 2028 | | |
+| ☐ | 33 | Specified-expenses note: rows add, totals agree, function lines described | 6, 13 | Financial Controller | 15 Sep 2028 | | |
+| ☐ | 34 | MPM note complete, with tax effects and comparatives | 7, 13 | Financial Controller | 15 Sep 2028 | | |
+| ☐ | 35 | Profit before taxation and profit for 2027 unchanged by restatement | 8, 13 | Financial Controller | 15 Sep 2028 | | |
+| ☐ | 36 | No field marked To be sourced remains; open items closed or accepted by CFO | 14 | CFO | 15 Sep 2028 | | |
 
 ---
 
@@ -710,6 +716,7 @@ Status: **N** not started, **P** in progress, **C** complete. The reviewer signs
 | **C3 reconciliation** | Line-by-line comparison of the 2027 statement under IAS 1 and IFRS 18, shown in the 2028 annual statements | Step 13 |
 | **C5 reconciliation** | The same comparison for the comparative quarter and year to date, shown in each first-year quarterly report | Steps 11, 12 |
 | **Category** | One of five groups for every item in profit or loss: operating, investing, financing, income taxes, discontinued operations. Not the same as cash flow sections | Every mapping decision |
+| **Closed period** | Time from draft results reaching the Board until they are public, when directors, the chief executive and executives may not deal in Saher's shares | Step 14 |
 | **Comparative year** | 1 July 2026 to 30 June 2027: published under IAS 1, then restated | Steps 4 to 10 |
 | **Condensed statements** | Shortened interim statements showing at least the required headings and subtotals | Step 11 |
 | **Disaggregation** | Splitting a total because its parts differ in a way that matters | Other income, other expenses |
@@ -726,6 +733,7 @@ Status: **N** not started, **P** in progress, **C** complete. The reviewer signs
 | **Operating category** | Everything that does not belong elsewhere, including unusual items | The default answer |
 | **Operating profit** | Total of the operating category. A required subtotal. Saher's old figure of the same name included investment income | Table 13 |
 | **Profit before financing and income taxes** | Operating profit plus the investing category. A required subtotal | Table 13 |
+| **PUCARS** | PSX's online system for company announcements | Steps 11, 14 |
 | **Reporting adjustment** | A move between lines made in the reporting file, with no ledger journal | Step 5 |
 | **Retrospective application** | Presenting the comparative as if the new rules had always applied | Step 4 |
 | **Specified expenses** | Depreciation, amortisation, employee benefits, impairment losses and inventory write-downs, disclosed by function line | Table 9 |
@@ -857,6 +865,8 @@ Use for each period in Table 16. Keep one block for the quarter and one for the 
 |---|---|---|---|---|
 | S.R.O. 2444(I)/2025, *Adoption of IFRS 18 and IFRS 19* | Securities and Exchange Commission of Pakistan | 12 December 2025 | Page 1 | [Open SECP page with the PDF](https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/) |
 | *Annual Financial Statements*, guidance on accounts under the Companies Act, 2017 | Securities and Exchange Commission of Pakistan | Undated web pages; read 16 December 2026 | Paragraphs on sections 223 and 237 | [Deadlines](https://www.secp.gov.pk/company-formation/running-a-company/accounts/); [approval, signature and half-year review](https://www.secp.gov.pk/?p=174) |
+| *PSX Regulations* (version dated 9 February 2026) | Pakistan Stock Exchange | 9 February 2026 | Regulations 5.6.4, 5.6.8 and 5.6.9, pages 55–56; 5.7A, pages 57–58; 5.9.2, page 59 | [Open PSX Regulations](https://www.psx.com.pk/psx/themes/psx/uploads/PSX-Regulations-February-09-2026_1.pdf) |
+| *Correspondence Manual for Companies Listed on PSX* | Pakistan Stock Exchange | Amended up to 31 August 2026 | Forms 1, 3, 7 and 8, pages 6–7, 12–14 and 18–21; corporate briefing sessions, pages 59–62 | [Open PSX manual](https://www.psx.com.pk/psx/themes/psx/uploads/Correspondance-Manual-CM-final-version-01.pdf) |
 | *Reports of the Boards 2025*, Accounting Standards Board report | Institute of Chartered Accountants of Pakistan | 2025 | Pages 162–163 | [Open report](https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf) |
 | *IAS 12 Application Guidance on Accounting for Minimum Taxes and Final Taxes* | Institute of Chartered Accountants of Pakistan, Accounting Standards Board | May 2024 | Section D1, page 8 | [Open ICAP guidance](http://www.icap.net.pk/wp-content/uploads/2024/05/IAS-12-Application-Guidance-on-Accounting-for-Minimum-Taxes-and-Final-Taxes.pdf) |
 | Agenda decision, *Scope of the Requirement to Disclose Expenses by Nature (IFRS 18)* | IFRS Interpretations Committee | April 2026 | Pages 1–2 | [Open decision](https://www.ifrs.org/content/dam/ifrs/supporting-implementation/agenda-decisions/2026/scope-of-the-requirement-to-disclose-expenses-by-nature-apr-26.pdf) |
@@ -870,6 +880,7 @@ Use for each period in Table 16. Keep one block for the quarter and one for the 
 [^4]: IFRS Interpretations Committee, agenda decision *Scope of the Requirement to Disclose Expenses by Nature (IFRS 18)*, April 2026, p. 1.
 [^5]: IFRS Interpretations Committee, *IFRIC Update November 2026*, December 2026 addendum, "Management-defined Performance Measures—Public Communications (IFRS 18)", Agenda Paper 9.
 [^6]: IFRS Interpretations Committee, *IFRIC Update November 2026*, December 2026 addendum, "Presentation of Operating Expenses (IFRS 18)", Agenda Paper 5.
+[^7]: PSX, *PSX Regulations*, 9 February 2026: 5.6.4, pp. 55–56 (closed period); 5.6.8 and 5.6.9, p. 56 (results, quarterly accounts within the Companies Act limit, annual report 21 days before the meeting); 5.7A, pp. 57–58 (corporate briefing session); 5.9.2, p. 59 (one week's notice). PSX, *Correspondence Manual*, amended up to 31 August 2026: pp. 18–21 (contents of the quarterly announcement; 30- and 60-day limits; fine of Rs 5,000 for each day late); p. 61 (briefing presentation published one day before).
 
 ---
 
@@ -880,10 +891,9 @@ The paragraphs cited from IFRS 18, IAS 7, IAS 34, IAS 8, IAS 12, IAS 19 and IFRS
 | # | Point | What we relied on | Effect on this manual |
 |---|---|---|---|
 | 1 | ICAP *Reports of the Boards 2025*, pp. 162–163, and ICAP's tax guidance, p. 8 | Both links were opened again, but the text could not be read in this session. The statements rest on the checks recorded for the CFO paper | Background, and one question for the Head of Tax. No figure depends on them |
-| 2 | Section 237 and section 223 of the Companies Act, 2017, in the Act itself | The SECP's own web pages | Filing limits in Table 2. Company Secretary to confirm against the current Act |
-| 3 | Pakistan Stock Exchange rules on results announcements | Not researched | An earlier or additional deadline could apply. Company Secretary to confirm |
-| 4 | How long transition records must be kept by law | Not researched | No period is stated. Follow company policy until confirmed |
-| 5 | Page references in the ICAP assignment brief (pp. 5–8 and 11) | The PDF was not available. Figures come from the project file and agree with the CFO paper | None on the figures; page numbers cannot be given |
-| 6 | IAS 12 status, split and governing law for WPPF and WWF | CFO paper | Classification is provisional |
-| 7 | Saher's loan agreement | Not provided | No covenant procedure is included |
-| 8 | Saher's ledger, registers, tax computation and quarterly reports | Not provided | Templates are blank where marked To be sourced |
+| 2 | PSX rule changes after the versions used (Regulations of 9 February 2026; Correspondence Manual to 31 August 2026) | Those two versions | Company Secretary to check for updates before the October 2027 report |
+| 3 | How long transition records must be kept by law | Not researched | No period is stated. Follow company policy until confirmed |
+| 4 | Page references in the ICAP assignment brief (pp. 5–8 and 11) | The PDF was not available. Figures come from the project file and agree with the CFO paper | None on the figures; page numbers cannot be given |
+| 5 | IAS 12 status, split and governing law for WPPF and WWF | CFO paper | Classification is provisional |
+| 6 | Saher's loan agreement | Not provided | No covenant procedure is included |
+| 7 | Saher's ledger, registers, tax computation and quarterly reports | Not provided | Templates are blank where marked To be sourced |
